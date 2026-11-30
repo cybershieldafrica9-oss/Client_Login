@@ -18,11 +18,1031 @@
         "placeholder": "New STRIDE diagram description",
         "thumbnail": "./public/content/images/thumbnail.stride.jpg",
         "version": "2.6.2",
-        "cells": []
+        "cells": [
+          {
+            "shape": "trust-boundary-curve",
+            "width": 200,
+            "height": 100,
+            "zIndex": -1,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Boundary",
+              "name": "Trust Boundary",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [
+                "c9ecaeb4-fed5-4f55-96e0-acc88866a6c4",
+                "2b0798ad-1e67-486b-951a-ec8de79556c8"
+              ],
+              "containedElements": [
+                "eafb571b-edbc-4a8b-a8fb-c245bea52079",
+                "bc72fcc5-3881-42cb-8c51-a1e6854c66a7",
+                "492a7c55-adb3-4c58-a2ea-c4d76ace0382"
+              ]
+            },
+            "labels": [
+              "Trust Boundary"
+            ],
+            "id": "e6d628e5-7d12-4421-ae06-d4a4ae50599a",
+            "source": {
+              "x": 210,
+              "y": -410
+            },
+            "target": {
+              "x": 230,
+              "y": -400
+            },
+            "vertices": [
+              {
+                "x": 280,
+                "y": -130
+              },
+              {
+                "x": 1190,
+                "y": -130
+              },
+              {
+                "x": 1240,
+                "y": -410
+              },
+              {
+                "x": 760,
+                "y": -460
+              },
+              {
+                "x": 210,
+                "y": -460
+              }
+            ]
+          },
+          {
+            "position": {
+              "x": 222.5,
+              "y": -350
+            },
+            "size": {
+              "width": 110,
+              "height": 80
+            },
+            "attrs": {
+              "text": {
+                "text": "User"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "actor",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "94cc7a2e-aa0d-41d7-aa29-661586080df6"
+                },
+                {
+                  "group": "right",
+                  "id": "a14386fe-3c56-42b3-9897-fa84614c90c3"
+                },
+                {
+                  "group": "bottom",
+                  "id": "fcd20883-ca2a-4c90-9104-4994932b2537"
+                },
+                {
+                  "group": "left",
+                  "id": "b1e457d9-0e3c-4146-b6e3-4dec734a4cb7"
+                }
+              ]
+            },
+            "id": "eafb571b-edbc-4a8b-a8fb-c245bea52079",
+            "zIndex": 0,
+            "data": {
+              "type": "tm.Actor",
+              "name": "User",
+              "description": "",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "providesAuthentication": false,
+              "threats": [
+                {
+                  "id": "3321c23c-6a0f-4565-9136-a25191230416",
+                  "title": "Group 5 ",
+                  "status": "Mitigated",
+                  "severity": "TBD",
+                  "type": "Spoofing",
+                  "description": "fake login page ",
+                  "mitigation": "multi factor authentication",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 1,
+                  "score": ""
+                },
+                {
+                  "id": "07ec0f0d-1609-4cee-b4f4-614950b477c8",
+                  "title": "group 5 STRIDE",
+                  "status": "Mitigated",
+                  "severity": "TBD",
+                  "type": "Repudiation",
+                  "description": "denying an action",
+                  "mitigation": "maintain audit logs",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 3,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 2,
+                "repudiation": 2
+              }
+            }
+          },
+          {
+            "position": {
+              "x": 548,
+              "y": -355
+            },
+            "size": {
+              "width": 80,
+              "height": 90
+            },
+            "attrs": {
+              "text": {
+                "text": "Browser"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "6999f768-bb6e-4c1e-af96-fa49541510ab"
+                },
+                {
+                  "group": "right",
+                  "id": "7432ba7c-5fff-4c34-9f97-92d2dad3c47a"
+                },
+                {
+                  "group": "bottom",
+                  "id": "84c7432d-f176-4c2a-bda2-b913a003ac16"
+                },
+                {
+                  "group": "left",
+                  "id": "d0c3b0ad-5f16-40da-86e1-aff02c9834da"
+                }
+              ]
+            },
+            "id": "bc72fcc5-3881-42cb-8c51-a1e6854c66a7",
+            "zIndex": 1,
+            "data": {
+              "type": "tm.Process",
+              "name": "Browser",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": false,
+              "privilegeLevel": "",
+              "threats": [
+                {
+                  "id": "cc3d5f06-4921-489b-9e93-4f57d65a8b8d",
+                  "title": "browser group 5",
+                  "status": "Mitigated",
+                  "severity": "TBD",
+                  "type": "Spoofing",
+                  "description": "pretending to be someone else",
+                  "mitigation": "use https,verify website urls and enable multi factp",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 6,
+                  "score": ""
+                },
+                {
+                  "id": "9d19b20e-bea1-434c-bb33-95724e103653",
+                  "title": "group 5 browser",
+                  "status": "Mitigated",
+                  "severity": "TBD",
+                  "type": "Tampering",
+                  "description": "modifying information",
+                  "mitigation": "TLS encryption",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 7,
+                  "score": ""
+                },
+                {
+                  "id": "7003af89-fb0c-4a89-bd3e-5683d78a295f",
+                  "title": "browser2 group 5",
+                  "status": "Mitigated",
+                  "severity": "TBD",
+                  "type": "Repudiation",
+                  "description": "denying an action",
+                  "mitigation": "maintain audit logs",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 8,
+                  "score": ""
+                },
+                {
+                  "id": "61a8d1f4-97d8-42ae-872e-f5b2c484b7ac",
+                  "title": "New STRIDE threat",
+                  "status": "Mitigated",
+                  "severity": "TBD",
+                  "type": "Information disclosure",
+                  "description": "exposing confidential information",
+                  "mitigation": "hash an salt passwords",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 9,
+                  "score": ""
+                },
+                {
+                  "id": "0eeb3d03-e385-489e-99f4-e21c4e341d5e",
+                  "title": "Group 5",
+                  "status": "Mitigated",
+                  "severity": "TBD",
+                  "type": "Denial of service",
+                  "description": "making a system or service unavailable to users",
+                  "mitigation": "using firewalls, rate limiting and DDoS protection",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 10,
+                  "score": ""
+                },
+                {
+                  "id": "0b15ed8c-f5aa-4dea-99be-d0cb4a9941ab",
+                  "title": "New STRIDE threat",
+                  "status": "Mitigated",
+                  "severity": "TBD",
+                  "type": "Elevation of privilege",
+                  "description": "gaining higher access rights without authorization",
+                  "mitigation": "apply least privilege, strong authentication and regular updates.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 11,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 1,
+                "tampering": 1,
+                "repudiation": 1,
+                "informationDisclosure": 1,
+                "denialOfService": 1,
+                "elevationOfPrivilege": 1
+              }
+            }
+          },
+          {
+            "position": {
+              "x": 850,
+              "y": -355
+            },
+            "size": {
+              "width": 90,
+              "height": 90
+            },
+            "attrs": {
+              "text": {
+                "text": "Auth Server"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "6999f768-bb6e-4c1e-af96-fa49541510ab"
+                },
+                {
+                  "group": "right",
+                  "id": "7432ba7c-5fff-4c34-9f97-92d2dad3c47a"
+                },
+                {
+                  "group": "bottom",
+                  "id": "84c7432d-f176-4c2a-bda2-b913a003ac16"
+                },
+                {
+                  "group": "left",
+                  "id": "d0c3b0ad-5f16-40da-86e1-aff02c9834da"
+                }
+              ]
+            },
+            "id": "492a7c55-adb3-4c58-a2ea-c4d76ace0382",
+            "zIndex": 2,
+            "data": {
+              "type": "tm.Process",
+              "name": "Auth Server",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": false,
+              "privilegeLevel": "",
+              "threats": [
+                {
+                  "id": "804c8c6c-7662-42b3-8dd0-22bed8721a7a",
+                  "title": "group 5",
+                  "status": "Mitigated",
+                  "severity": "TBD",
+                  "type": "Spoofing",
+                  "description": "pretending to be a legitimate user or system",
+                  "mitigation": "use strong passwords, MFA and digital certificates.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 13,
+                  "score": ""
+                },
+                {
+                  "id": "0df06080-f924-4d1a-a94b-659793d1df9f",
+                  "title": "group 5",
+                  "status": "Mitigated",
+                  "severity": "TBD",
+                  "type": "Tampering",
+                  "description": "unauthorize modification of data or information.",
+                  "mitigation": "use encryption, file integritychecks and access controls.\n",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 14,
+                  "score": ""
+                },
+                {
+                  "id": "7e9993df-6d78-4c25-a248-c072243a4331",
+                  "title": "group 5",
+                  "status": "Mitigated",
+                  "severity": "TBD",
+                  "type": "Repudiation",
+                  "description": "denying an action or a transaction that was performed.",
+                  "mitigation": "mainatin audit logs and digital signatures.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 15,
+                  "score": ""
+                },
+                {
+                  "id": "d9c23b9e-24d1-40d5-9e1b-f74cd7d010cc",
+                  "title": "Group 5",
+                  "status": "Mitigated",
+                  "severity": "TBD",
+                  "type": "Information disclosure",
+                  "description": "unauthorized access to confidential information",
+                  "mitigation": "encrypt sensitive data and enforce access controls.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 16,
+                  "score": ""
+                },
+                {
+                  "id": "f48dd477-80c9-4a6b-9481-46311d5f8b58",
+                  "title": "Group 5",
+                  "status": "Mitigated",
+                  "severity": "TBD",
+                  "type": "Denial of service",
+                  "description": "making system or service unavailable to users",
+                  "mitigation": "use firewalls, rate limiting and DDoS protection.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 17,
+                  "score": ""
+                },
+                {
+                  "id": "4bc0c0d6-f3a2-47b3-8f62-5f41c143ecfd",
+                  "title": "Group 5",
+                  "status": "Mitigated",
+                  "severity": "TBD",
+                  "type": "Elevation of privilege",
+                  "description": "gaining higher access rights without authorization",
+                  "mitigation": "apply least privilege, strong authenticaton and regula updates.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 18,
+                  "score": ""
+                },
+                {
+                  "id": "b70eb92b-24f1-432f-9adf-1c7f24c35fba",
+                  "title": "Group 5",
+                  "status": "Mitigated",
+                  "severity": "TBD",
+                  "type": "Spoofing",
+                  "description": "pretending to be a legitimate user or system",
+                  "mitigation": "use of strong passwords, MFA and digital signatures",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 19,
+                  "score": ""
+                },
+                {
+                  "id": "e4eb7235-b41b-465c-8c37-a3dc1206256b",
+                  "title": "Group 5",
+                  "status": "Accepted",
+                  "severity": "TBD",
+                  "type": "Repudiation",
+                  "description": "denying an action or a transaction that was performed.",
+                  "mitigation": "maintaining audit logs and digital signatures.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 20,
+                  "score": ""
+                },
+                {
+                  "id": "7b7ac279-a517-4118-8cd7-23d5f676b750",
+                  "title": "Group 5",
+                  "status": "Mitigated",
+                  "severity": "TBD",
+                  "type": "Information disclosure",
+                  "description": "unauthorized access to confidential information",
+                  "mitigation": "encrypt sensitive data and enforce access controls.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 21,
+                  "score": ""
+                },
+                {
+                  "id": "99605002-b541-404d-9ec3-b2d5ea255344",
+                  "title": "Group 5",
+                  "status": "Mitigated",
+                  "severity": "TBD",
+                  "type": "Denial of service",
+                  "description": "making information or service unavailable to users.",
+                  "mitigation": "use firewalls, rate limiting and DDoS protection",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 22,
+                  "score": ""
+                },
+                {
+                  "id": "809f5d90-0339-4470-9e60-dc294efa9f0e",
+                  "title": "Group 5",
+                  "status": "Mitigated",
+                  "severity": "TBD",
+                  "type": "Elevation of privilege",
+                  "description": "gaining higher access rights without authorization",
+                  "mitigation": "apply least privilege, strong authentication and regular updates.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 23,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 2,
+                "tampering": 2,
+                "repudiation": 2,
+                "informationDisclosure": 2,
+                "denialOfService": 2,
+                "elevationOfPrivilege": 2
+              }
+            },
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove"
+              ],
+              "name": null
+            }
+          },
+          {
+            "position": {
+              "x": 1150,
+              "y": -350
+            },
+            "size": {
+              "width": 120,
+              "height": 80
+            },
+            "attrs": {
+              "topLine": {
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              },
+              "bottomLine": {
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "store",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "fa91bff4-f611-4115-a519-c2a87fda250c"
+                },
+                {
+                  "group": "right",
+                  "id": "58ee005c-938b-40ca-9550-e22c2ce534f6"
+                },
+                {
+                  "group": "bottom",
+                  "id": "ae4eb0ff-4fa4-493b-827d-fb7a0c5f4dea"
+                },
+                {
+                  "group": "left",
+                  "id": "7c848386-7460-4ff4-bd43-66bb490a8e03"
+                }
+              ]
+            },
+            "id": "2939f476-dc4a-4e83-a15a-b6798d79a150",
+            "zIndex": 3,
+            "data": {
+              "type": "tm.Store",
+              "name": "Store",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isALog": false,
+              "isEncrypted": false,
+              "isSigned": false,
+              "storesCredentials": false,
+              "storesInventory": false,
+              "threats": [
+                {
+                  "id": "e59ab8d1-536c-462a-8e6d-55386295f1b9",
+                  "title": "Group 5",
+                  "status": "Mitigated",
+                  "severity": "TBD",
+                  "type": "Tampering",
+                  "description": "unauthorize modification of data or information",
+                  "mitigation": "use encryption, file integrity checks and access controls.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 26,
+                  "score": ""
+                },
+                {
+                  "id": "e9adc80a-4563-4035-9188-c3556d8cf30c",
+                  "title": "Group 5",
+                  "status": "Mitigated",
+                  "severity": "TBD",
+                  "type": "Repudiation",
+                  "description": "denying an action or transaction that was performed.",
+                  "mitigation": "maintain audit logs and digital signatures.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 27,
+                  "score": ""
+                },
+                {
+                  "id": "fade9dfe-02d6-4e74-875f-2e79077de7ed",
+                  "title": "group 5",
+                  "status": "Mitigated",
+                  "severity": "TBD",
+                  "type": "Information disclosure",
+                  "description": "unauthorized access to confidential information.",
+                  "mitigation": "encrypt sensitive data and enforce access controls.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 28,
+                  "score": ""
+                },
+                {
+                  "id": "472fb5f6-f87d-4623-a87a-459214465658",
+                  "title": "Group5",
+                  "status": "Mitigated",
+                  "severity": "TBD",
+                  "type": "Denial of service",
+                  "description": "making systems or services unavailable to users",
+                  "mitigation": "use firewalls, rate limiting and DDoS protection.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 29,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "tampering": 2,
+                "repudiation": 1,
+                "informationDisclosure": 1,
+                "denialOfService": 1
+              }
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Data Flow",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": [
+                "e6d628e5-7d12-4421-ae06-d4a4ae50599a"
+              ]
+            },
+            "labels": [
+              "Data Flow"
+            ],
+            "id": "c9ecaeb4-fed5-4f55-96e0-acc88866a6c4",
+            "source": {
+              "x": 333,
+              "y": -306
+            },
+            "target": {
+              "cell": "bc72fcc5-3881-42cb-8c51-a1e6854c66a7",
+              "port": "d0c3b0ad-5f16-40da-86e1-aff02c9834da"
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Login Request",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": [
+                "e6d628e5-7d12-4421-ae06-d4a4ae50599a"
+              ]
+            },
+            "labels": [
+              "Login Request"
+            ],
+            "id": "2b0798ad-1e67-486b-951a-ec8de79556c8",
+            "source": {
+              "x": 628,
+              "y": -312
+            },
+            "target": {
+              "cell": "492a7c55-adb3-4c58-a2ea-c4d76ace0382",
+              "port": "d0c3b0ad-5f16-40da-86e1-aff02c9834da"
+            },
+            "vertices": [
+              {
+                "x": 740,
+                "y": -312
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Data Flow",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Data Flow"
+            ],
+            "id": "7c0b8caf-83b1-4e88-b709-710f7dcf7c83",
+            "source": {
+              "x": 940,
+              "y": -311
+            },
+            "target": {
+              "cell": "2939f476-dc4a-4e83-a15a-b6798d79a150",
+              "port": "7c848386-7460-4ff4-bd43-66bb490a8e03"
+            }
+          }
+        ]
       }
     ],
     "diagramTop": 2,
     "reviewer": "Tim",
-    "threatTop": 0
+    "threatTop": 29
   }
 }
